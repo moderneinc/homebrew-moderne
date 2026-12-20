@@ -2,9 +2,9 @@ class Mod < Formula
   desc "Automated code remediation."
   homepage "https://moderne.io"
   license :public_domain
-  url "https://artifacts.codegenomeproject.org/maven/io/moderne/moderne-cli/4.15.3/moderne-cli-4.15.3-modw.sh"
-  sha256 "ccbd8d36bdd5524a8b681ba3b214ac429d2054a1523172941db7bfda67a7626b"
-  version "4.15.3"
+  url "https://artifacts.codegenomeproject.org/maven/io/moderne/moderne-cli/4.16.0/moderne-cli-4.16.0-modw.sh"
+  sha256 "c87583a432c173b9b84904e38cb57fe8f8f747273d9f71cc915cf4c892e229f0"
+  version "4.16.0"
 
   def install
     bin.install "moderne-cli-#{version}-modw.sh" => "modw"
